@@ -1,21 +1,21 @@
 # Índice
 
 * Servidor del curso
-    * [Conexión]()
-    * [Cambio de contraseña]()
-    * [Organización de carpetas]()
-    * [Ruta de la aplicación web]()
+    * [Conexión](https://github.com/IIC2413/Syllabus-2020-2/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#conexi%C3%B3n-con-el-servidor)
+    * [Cambio de contraseña](https://github.com/IIC2413/Syllabus-2020-2/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#cambio-de-clave-del-usuario)
+    * [Organización de carpetas](https://github.com/IIC2413/Syllabus-2020-2/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#organizaci%C3%B3n-del-servidor)
+    * [Ruta de la aplicación web](https://github.com/IIC2413/Syllabus-2020-2/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#ruta-de-la-aplicaci%C3%B3n-web-hosteada-en-el-servidor)
 
 * Subir archivos al servidor
-    * [Introducción]()
-    * [Opción 1: Utilizar un repositorio de git]()
-    * [Opción 2: No utilizar un repositorio]()
+    * [Introducción](https://github.com/IIC2413/Syllabus-2020-2/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#introducci%C3%B3n)
+    * [Opción 1: Utilizar un repositorio de git](https://github.com/IIC2413/Syllabus-2020-2/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#opci%C3%B3n-1-utilizar-un-repositorio-de-git)
+    * [Opción 2: No utilizar un repositorio](https://github.com/IIC2413/Syllabus-2020-2/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#opci%C3%B3n-2-no-utilizar-un-repositorio)
 
 * Base de Datos (Postgresql)
-    * [Ingresar]()
-    * [Cambio de contraseña]()
-    * [Comandos]()
-    * [Importar datos]()
+    * [Ingresar](https://github.com/IIC2413/Syllabus-2020-2/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#ingresar-al-dbms-postgres)
+    * [Cambio de contraseña](https://github.com/IIC2413/Syllabus-2020-2/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#cambio-de-clave-postgres)
+    * [Comandos](https://github.com/IIC2413/Syllabus-2020-2/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#sintaxis-en-postgres)
+    * [Importar datos](https://github.com/IIC2413/Syllabus-2020-2/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#importar-datos-en-postgres)
 
 ## Servidor del curso
 
