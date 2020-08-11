@@ -2,7 +2,7 @@ Bienvenido al Wiki del curso, aquí subiremos tutoriales que pueden servir para 
 
 ### Para la entrega 1
 
-* [Tutorial Servidor y BD Postgresql]()(Servidor, Postgres, Filezilla, etc.)
+* [Tutorial Servidor y BD Postgresql](https://github.com/IIC2413/Syllabus-2020-2/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql)(Servidor, Postgres, Filezilla, etc.)
 
 ### Otros
 
