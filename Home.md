@@ -1,5 +1,10 @@
 Bienvenido al Wiki del curso, aquí subiremos tutoriales que pueden servir para el desarrollo de tu proyecto!
 
+### Para la entrega 3
+
+* [Ejecutar procedimientos almacenados](https://github.com/IIC2413/Syllabus-2020-2/wiki/Ejecutar-Procedimientos-Almacenados)
+* [Ejecutar Procedimiento Almacenado en la BD](https://github.com/IIC2413/Syllabus-2020-2/wiki/Ejecutar-Procedimiento-Almacenado-en-la-BD)
+
 ### Para la entrega 2
 
 * [Conexión PHP a Postgres](https://github.com/IIC2413/Syllabus-2020-2/wiki/Conexión-a-Postgres-desde-PHP)
