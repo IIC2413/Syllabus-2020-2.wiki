@@ -137,3 +137,6 @@ Y hacemos la siguiente consulta:
 
 Donde veremos todas las películas que agregamos mediante Python.
 
+# Problemas al conectarse a la base de datos?
+
+En el caso de que tengas algún problema de conexión te invitamos a visitar la siguiente [página](https://github.com/IIC2413/Syllabus-2020-2/wiki/Problemas-al-conectarse-a-postgres) y en el caso de que tu error no se encuentre aquí, te invitamos a que envíes una issue para que el equipo docente te pueda ayudar.
