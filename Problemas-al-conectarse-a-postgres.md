@@ -1,6 +1,7 @@
-# Algunos errores que pueden ocurrir al conectar una aplicación a una base de datos son los siguientes
+## Algunos errores que pueden ocurrir al conectar una aplicación a una base de datos son los siguientes
 
-### could not connect to the server: Connection refused
+### Could not connect to the server: Connection refused
+
 ```
 could not connect to the server: Connection refused()
         Is the server running on host "localhost" (127.0.0.1) and accepting
