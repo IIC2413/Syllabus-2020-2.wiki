@@ -1,5 +1,9 @@
 Bienvenido al Wiki del curso, aquí subiremos tutoriales que pueden servir para el desarrollo de tu proyecto!
 
+### Para la Entrega 4
+
+* [Ejecutar Flask en Local](https://github.com/IIC2413/Syllabus-2020-2/wiki/Ejecutar-Flash-en-Local)
+* [Conexión Remota MongoDB y PyMongo](https://github.com/IIC2413/Syllabus-2020-2/wiki/Conexión-Remota-MongoDB-y-PyMongo)
 ### Para la entrega 3
 
 * [Ejecutar procedimientos almacenados](https://github.com/IIC2413/Syllabus-2020-2/wiki/Ejecutar-Procedimientos-Almacenados)
