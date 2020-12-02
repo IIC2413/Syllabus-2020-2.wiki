@@ -1,5 +1,9 @@
 Bienvenido al Wiki del curso, aquí subiremos tutoriales que pueden servir para el desarrollo de tu proyecto!
 
+### Para la Entrega 5
+
+* [Deploy a Heroku](https://github.com/IIC2413/Syllabus-2020-2/wiki/Deploy-a-Heroku)
+
 ### Para la Entrega 4
 
 * [Ejecutar Flask en Local](https://github.com/IIC2413/Syllabus-2020-2/wiki/Ejecutar-Flask-en-Local)
