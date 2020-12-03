@@ -1,7 +1,7 @@
 Bienvenido al Wiki del curso, aquí subiremos tutoriales que pueden servir para el desarrollo de tu proyecto!
 
 ### Para la Entrega 5
-
+* [Consumir API](https://github.com/IIC2413/Syllabus-2020-2/wiki/Consumir-API)
 * [Deploy a Heroku](https://github.com/IIC2413/Syllabus-2020-2/wiki/Deploy-a-Heroku)
 
 ### Para la Entrega 4
